@@ -1,6 +1,6 @@
 # 🏫 教培机构私域运营专家 Agent
 
-> 基于 QClaw 平台的 AI Agent，帮助教培机构从公域获客转向私域精细化运营
+> 基于 GitHub 平台的 AI Agent，帮助教培机构从公域获客转向私域精细化运营
 
 ## ✨ 核心能力
 
@@ -24,7 +24,7 @@
 
 ## 🚀 快速开始
 
-### 在 QClaw 中使用
+### 在 GitHub 中使用
 
 ```
 /agent edu-private-operations
@@ -106,5 +106,5 @@ AaronNee520
 
 ## 🔗 相关链接
 
-- [QClaw Agent Store](https://clawhub.ai/skills/edu-private-operations)
+- [GitHub](https://github.com/AaronNee520/edu-private-operations-agent)
 - [GitHub 仓库](https://github.com/AaronNee520/edu-private-operations-agent)
